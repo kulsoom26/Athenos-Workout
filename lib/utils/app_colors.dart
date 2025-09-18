@@ -1,0 +1,24 @@
+import 'dart:ui';
+
+const Color kPrimaryColor = Color(0xFFEEFF00);
+const Color kSecondaryColor = Color(0xFF272F3C);
+const Color kInactiveColor = Color(0xFF727272);
+const Color kHintColor = Color(0xFF393C43);
+const Color kButtonTextColor = Color(0xFF191F27);
+const Color kScaffoldColor = Color(0xFF191F27);
+const Color kWhiteColor = Color(0xffFFFFFF);
+const Color kTextfieldBgColor = Color(0xFFD7E0EA);
+const Color kGreyColor = Color(0xFFD7D8D9);
+const Color kPaginationInactiveColor = Color(0xFFFDFFDE);
+const Color kRedColor = Color(0xFFFF0000);
+const Color kPurpleColor = Color(0xFFBD37C0);
+const Color kChartTitle = Color(0xFFA1A1AA);
+const Color kBlueColor = Color(0xFF04B5E9);
+const Color kGreenColor = Color(0xFF73F423);
+const Color kOrangeColor = Color(0xFFFF5F00);
+const Color kCancelGreyColor = Color(0xFFCDCDCD);
+const Color kTealColor = Color(0xFF00FFD1);
+const Color kNotDOneColor = Color(0xFF4F545F);
+const Color kDividerColor = Color(0xFF4E4E4E);
+const Color kGreenColor1 = Color(0xFF008000);
+const Color kGreenColor2 = Color(0xFF5AD654);

@@ -1,0 +1,2 @@
+/Users/kulsoom/Desktop/DevConst/BoSand/android/app/.cxx/RelWithDebInfo/3d11444x/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/kulsoom/Desktop/DevConst/BoSand/android/app/.cxx/RelWithDebInfo/3d11444x/arm64-v8a/CMakeFiles/rebuild_cache.dir

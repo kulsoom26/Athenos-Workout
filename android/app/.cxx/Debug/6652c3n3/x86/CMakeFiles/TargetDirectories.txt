@@ -1,0 +1,2 @@
+C:/Users/USER/Desktop/Devconst/bo_sand/android/app/.cxx/Debug/6652c3n3/x86/CMakeFiles/edit_cache.dir
+C:/Users/USER/Desktop/Devconst/bo_sand/android/app/.cxx/Debug/6652c3n3/x86/CMakeFiles/rebuild_cache.dir
